@@ -77,4 +77,5 @@ public class UtilisateurController {
     ) {
         return utilisateurService.modifierEnseignant(id, request);
     }
+
 }
